@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Token System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hospital Token Queue System</h1>
+
+        <div class="card">
+            <h3>Register Patient</h3>
+            <input type="text" id="patientName" placeholder="Enter Patient Name">
+            <button onclick="issueToken()">Issue Token</button>
+        </div>
+
+        <div class="actions">
+            <button class="serve-btn" onclick="servePatient()">Serve Next Patient</button>
+        </div>
+
+        <div class="card">
+            <h3>Search Token</h3>
+            <input type="number" id="searchToken" placeholder="Token Number">
+            <button onclick="searchPatient()">Search</button>
+            <p id="searchResult"></p>
+        </div>
+
+        <div class="display-area">
+            <div class="list-container">
+                <h3>Now Serving</h3>
+                <div id="nowServing" class="serving-box">None</div>
+            </div>
+            
+            <div class="list-container">
+                <h3>Waiting List</h3>
+                <ul id="waitingList"></ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
